@@ -1,0 +1,8 @@
+streamlit>=1.40
+numpy
+pandas
+opencv-python-headless
+scikit-learn
+joblib
+plotly
+pillow
